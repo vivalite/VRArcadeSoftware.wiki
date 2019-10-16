@@ -1,6 +1,6 @@
 # Folder Structure
 
-Under the root directory:
+## Under the root directory
 
 **BuildTemp** - Temporary build folder.
 
@@ -10,7 +10,7 @@ Under the root directory:
 
 **NSISInstallerProject** - Installer projects
 
-Under the VRArcadeSource directory:
+## Under the VRArcadeSource directory
 
 **!CommonDLLs** - Common DLLs will be stored here
 
@@ -40,7 +40,7 @@ Under the VRArcadeSource directory:
 - NVIDIA GeForce GTX 970 or greater
 - HTC VIVE
 
-#Development System Software Requirement
+# Development System Software Requirement
 - Windows 10 
 - Visual Studio 2019 (You need to acquire your own)
 - Telerik UI For WinForms (You need to acquire your own)
@@ -51,6 +51,6 @@ Under the VRArcadeSource directory:
 - MySQL Connect 8.0.15+ (Download from [here](https://dev.mysql.com/downloads/connector/net/))
 - NSIS (Download from [here](https://nsis.sourceforge.io/Download))
 
-#Developing System Setup
+# Developing System Setup
 
-
+WIP...
