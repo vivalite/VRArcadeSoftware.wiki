@@ -50,7 +50,3 @@
 - Mariadb 10.4.8+ (Download from [here](https://mariadb.org/))
 - MySQL Connect 8.0.15+ (Download from [here](https://dev.mysql.com/downloads/connector/net/))
 - NSIS (Download from [here](https://nsis.sourceforge.io/Download))
-
-# Developing System Setup
-
-WIP...
