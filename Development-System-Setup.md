@@ -11,7 +11,6 @@ On a Windows 10 computer:
 # Install Optional Software
 If you want to get waiver running you will need to install PHP7 & (IIS / Apache / Nginx) on the server PC. Ideally the waiver server should be the same computer that hosts the Server Service. Otherwise you need to modify client URL in index.php
 
+# Database Setup
+First secure your database and do not allow remote root login. Login as root use for example HeidiSQL. Create a database call "vrarcade". Run [this SQL script](https://github.com/vivalite/VRArcadeSoftware/blob/master/NSISInstallerProject/SupportingFiles/SQL.sql) to create base database structure and insert default data. Run [this SQL script](https://github.com/vivalite/VRArcadeSoftware/blob/master/NSISInstallerProject/SupportingFiles/SETUP.sql) to create user "vrarcade" and grant it on the vrarcade database.
 
-
-
-To be continued
