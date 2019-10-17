@@ -27,11 +27,14 @@ This is the electronic version of waiver signing web software that customer sign
 Technology: PHP7, MySQL, JQuery, Bootstrap, SASS, Ajax
 
 # System Requirements
-## Development System Hardware Requirement
+## Gaming & Development System Hardware Requirement
 - Intel i5-4590 / AMD FX 8350 equivalent or greater
 - 8GB RAM
 - NVIDIA GeForce GTX 970 or greater
 - HTC VIVE
+
+## Server & Management System Hardware Requirement
+- TBA
 
 ## Development System Software Requirement
 - Windows 10 
