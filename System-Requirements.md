@@ -5,7 +5,7 @@
 - HTC VIVE
 - Windows 10 Any Version
 
-# Server Requirement
+# Server System Requirement
 - Any Intel i3 & above or AMD equivalent CPU
 - 16GB RAM
 - Windows 10 Any Version
