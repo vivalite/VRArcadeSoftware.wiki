@@ -14,3 +14,21 @@ If you want to get waiver running you will need to install PHP7 & (IIS / Apache 
 # Database Setup
 First secure your database and do not allow remote root login. Login as root use for example HeidiSQL. Create a database call "vrarcade". Run [this SQL script](https://github.com/vivalite/VRArcadeSoftware/blob/master/NSISInstallerProject/SupportingFiles/SQL.sql) to create base database structure and insert default data. Run [this SQL script](https://github.com/vivalite/VRArcadeSoftware/blob/master/NSISInstallerProject/SupportingFiles/SETUP.sql) to create user "vrarcade" and grant it on the vrarcade database.
 
+# Verify The Solution Build
+Use Visual Studio 2019 to open following solution and try to build manually:
+- VRGameSelectorServer
+- VRGameSelectorClientDaemon
+- ManagingSystem
+- VRArcadeHelper
+
+Use Unity 3D to open following solution and try to build: (Note: these are not Visual Studio projects!)
+- VRGameSelectorClientUI
+- VRGameSelectorDashboardUnity
+
+If no problem encountered, try run the Build.bat in each above mentioned solution folder. If encountered issue please log it in the [issue](https://github.com/vivalite/VRArcadeSoftware/issues) tab.
+
+Once all Build.bat runs without issue, you can try to run the BuildAllApplications.bat in root folder. This command will generate final Server, Client and Managing System files in the BuildTemp folder.
+
+If everything run smoothly, you can run the BuildInsallerNSIS.bat to build the installer.
+
+When Installers are built, copy them to their intended PC & run. Make sure you modify the IP address in config.xml and copy it with the installer.
