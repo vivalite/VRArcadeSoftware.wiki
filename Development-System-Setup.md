@@ -1,1 +1,17 @@
-WIP
+# Install Required Software
+On a Windows 10 computer:
+1. Install Visual Studio 2019 from [here](https://visualstudio.microsoft.com/vs/), default installation should be OK.
+2. Telerik UI For WinForms 2018.1.220.40 or above version. (Download from [here](https://www.telerik.com/products/winforms.aspx))
+3. Install Entity Developer Free (Download from [here](https://www.devart.com/entitydeveloper/?gclid=Cj0KCQjwuZDtBRDvARIsAPXFx3DaCf0VGQ1xjnVl_pjoVd3mDDRtqQztLFSk3iGgs05zfGGyiQtJp6EaAimyEALw_wcB))
+4. Install Steam & Steam VR (Download Steam from [here](https://store.steampowered.com/))
+5. Install Unity 5.3.6f1 or 5.3.6p1 (Download from [here](https://unity3d.com/get-unity/download/archive)) Note: Currently we do not support higher version of Unity3D due to dashboard overlay issue.
+6. Install MariaDB 10.4.8+ (Download from [here](https://mariadb.org/))
+7. Install NSIS (Download from [here](https://nsis.sourceforge.io/Download)) Note: You also need to install the plugins from [this folder](https://github.com/vivalite/VRArcadeSoftware/tree/master/NSISInstallerProject/NSIS_Pre_Setup) or installer won't build.
+
+# Install Optional Software
+If you want to get waiver running you will need to install PHP7 & (IIS / Apache / Nginx) on the server PC. Ideally the waiver server should be the same computer that hosts the Server Service. Otherwise you need to modify client URL in index.php
+
+
+
+
+To be continued
