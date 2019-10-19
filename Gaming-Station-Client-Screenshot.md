@@ -6,8 +6,6 @@
 
 ![](https://raw.githubusercontent.com/vivalite/VRArcadeSoftware/master/DOCs/Images/3.4.png)
 
-![](https://raw.githubusercontent.com/vivalite/VRArcadeSoftware/master/DOCs/Images/3.5.png)
-
 ![](https://raw.githubusercontent.com/vivalite/VRArcadeSoftware/master/DOCs/Images/3.6.png)
 
 ![](https://raw.githubusercontent.com/vivalite/VRArcadeSoftware/master/DOCs/Images/3.7.png)
