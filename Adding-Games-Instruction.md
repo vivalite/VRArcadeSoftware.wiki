@@ -36,3 +36,59 @@ For example:
     |____<Game 1>
 
 One game tile can exist in multiple category. Note that the first level tiles are usually the category type of tiles. You will need to make an image and description for this type of tile. I usually manually create the image with the category short name on it.
+
+# Adding Games to The Management System
+
+Once you have every piece of information collected, open the management system, click Options, go to Tile Configuration tab.
+
+It is always a good idea to create a new config set then assign it to one station for test. This can avoid any unintended issue affecting all production stations while testing settings.
+
+To create a new config set, click New button, then give a name.
+
+![](https://raw.githubusercontent.com/vivalite/VRArcadeSoftware/master/DOCs/Images/image001.jpg)
+
+![](https://raw.githubusercontent.com/vivalite/VRArcadeSoftware/master/DOCs/Images/image002.jpg)
+
+Now you should see the new configuration set in the drop down.
+
+![](https://raw.githubusercontent.com/vivalite/VRArcadeSoftware/master/DOCs/Images/image003.jpg)
+
+Go to Client Configuration tab. Double click one computer you want to designate as testing computer, change the tile configuration set to the new set you’ve just created.
+
+![](https://raw.githubusercontent.com/vivalite/VRArcadeSoftware/master/DOCs/Images/image004.jpg)
+
+![](https://raw.githubusercontent.com/vivalite/VRArcadeSoftware/master/DOCs/Images/image005.jpg)
+
+![](https://raw.githubusercontent.com/vivalite/VRArcadeSoftware/master/DOCs/Images/image006.jpg)
+
+Now go back to Tile Configuration tab and select the new set.
+
+![](https://raw.githubusercontent.com/vivalite/VRArcadeSoftware/master/DOCs/Images/image007.jpg)
+
+Click Add 1st Level Tile button to add first level tile. If you want to add sub level tile, select one of the first level tile then click Add 2nd Level Tile button. You can use the Copy Tile button to copy tile from the same or other config set to save some typing works.
+
+Following is a sample first level category tile. Notice the only limited fields are filled.
+
+![](https://raw.githubusercontent.com/vivalite/VRArcadeSoftware/master/DOCs/Images/image008.jpg)
+
+Following is a typical game tile. 
+
+![](https://raw.githubusercontent.com/vivalite/VRArcadeSoftware/master/DOCs/Images/image009.jpg)
+
+You can put in the earlier collected game title, description, image, full path to executable file, video URL and it will be a new game tile.
+
+Note in the Command field we currently support 3 ways to exectue the game. The recommended way is using the game executable. For example: 
+
+    C:\Program Files (x86)\Steam\steamapps\common\Brookhaven\BrookhavenGame\Binaries\Win64\BrookhavenGame-Win64-Shipping.exe
+
+The second way to execute the game is through the Steam. This is for game that have very deep Steam interaction and cannot execute directly. You will need to put in the steam URL instead of executable (The steam URL can be obtained by generate desktop icon in the Steam game property dialog). After the steam URL you need to put in a pair of square brackets and within the bracket is the game executable(s) to monitor, separate each executable with comma. For example, The Lab is calling 3 executables through the entire game. Our system will periodically check is any of these 3 executables are running, if none of them are running, customer will be redirected to the game selector menu. 
+
+    steam://rungameid/450390[C:\Program Files (x86)\Steam\steamapps\common\The Lab\TheLab\win64\TheLab.exe,C:\Program Files (x86)\Steam\steamapps\common\The Lab\SecretShop\win64\SecretShop.exe,C:\Program Files (x86)\Steam\steamapps\common\The Lab\RobotRepair\bin\win64\vr.exe]
+
+The third way of executing the game is using game’s entry/main executable path instead of Steam URL. For example, for the game The Blu we are monitoring two executables like below:
+
+    C:\Games\theBlu\theblu.exe[C:\Games\theBlu\theblu.exe,C:\Games\theBlu\encounter.exe]
+
+After done config set update please click “Sync All Tile Config to Client” button to update all clients’ local tile set (in-headset menu). This will not terminate current playing session however please do not click this button too frequently as this will generate a lot traffic on your local network.
+
+
