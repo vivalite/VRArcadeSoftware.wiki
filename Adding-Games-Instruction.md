@@ -1,5 +1,5 @@
 # Preparation - Part I
-To add game to game menu, you will need to have:
+## To add game to game menu, you will need to have:
 1. Game installed and run at least once on every intended game station.
 * For steam game, install through steam. Must run game at least once to complete game installation.
 2.	Game’s main executable file path figured out.
@@ -11,9 +11,28 @@ To add game to game menu, you will need to have:
 4.	Game description. Again, this can be copy-paste from Steam Store game page. Minor wording change may need to keep the description short and related.
 5.	Game video. I usually download the video from Steam Store use Firefox+Video Download Helper, convert the video to MP4/AVI, then upload the file to the management server path and make video accessible through IIS. 
 
-In summary the exercise before adding a game is: 
+## In summary the exercise before adding a game is: 
 1.	Install game on target station.
 2.	Record game executable file path
 3.	Gather game image.
 4.	Gather game description.
 5.	Gather game introduction video.
+
+# Preparation - Part II
+Now we need to plan out the game menu structure.
+
+At this moment our in-headset menu system can only span to one level deep. Each level can contain up to 32 tiles but the optimal is up to 9 tiles for the first level and up to 16 for the second level.
+
+For example:
+
+    <Category 1>
+    |____<Game 1>
+    |____<Game 2>
+    |____<Game 3>
+    
+    <Category 2>
+    |____<Game 4>
+    |____<Game 5>
+    |____<Game 1>
+
+One game tile can exist in multiple category. Note that the first level tiles are usually the category type of tiles. You will need to make an image and description for this type of tile. I usually manually create the image with the category short name on it.
